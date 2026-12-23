@@ -1,0 +1,1312 @@
+{
+  "scenes": [
+    {
+      "id": "1a7375b6-e5ba-4d91-9757-6c399f8b4397",
+      "title": "10   Library Reception",
+      "image": "images/panorama-001.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 2.4672967705184217,
+        "pitch": 0.3449324681413515,
+        "roll": 0,
+        "fov": 1.3807152645149754
+      },
+      "linkHotspots": [
+        {
+          "id": "ccf591cd-7816-42e8-b895-76f8677457b3",
+          "yaw": 2.576283439749135,
+          "pitch": 0.10813602091024777,
+          "rotation": 180,
+          "targetSceneId": "1dd8dfeb-09a6-4791-95a5-73c2cc83e71b"
+        },
+        {
+          "id": "8a034d79-ff84-4c3c-9cbe-f2e0282537bc",
+          "yaw": 1.3900171371913608,
+          "pitch": 0.14013370250233947,
+          "rotation": 270,
+          "targetSceneId": "d9762334-3737-42a9-8904-7e8b90873612"
+        }
+      ],
+      "infoHotspots": [
+        {
+          "id": "a9e27eec-a2b0-4ef4-9380-a2a07f09a3f6",
+          "yaw": -0.17022064367095346,
+          "pitch": -0.1503480404829336,
+          "rotation": 0,
+          "title": "Perpustakaan PTAR",
+          "text": "Ditubuhkan pada tahun 2015, PTAR Kampus Raub menyokong pembelajaran, pengajaran dan penyelidikan melalui ruang belajar, komputer, bantuan penyelidikan dan sumber digital UiTM. Sebahagian daripada rangkaian perpustakaan UiTM Cawangan Pahang."
+        },
+        {
+          "id": "c1169e20-fd42-465b-abc6-c0c97343a143",
+          "yaw": -0.9185285479435272,
+          "pitch": 0.0024574889283215384,
+          "rotation": 0,
+          "title": "hello",
+          "text": "tata"
+        }
+      ],
+      "siteId": "library-reception",
+      "siteGroup": "ptar",
+      "siteTitle": "Library Reception"
+    },
+    {
+      "id": "d9762334-3737-42a9-8904-7e8b90873612",
+      "title": "11_Library_StudyArea",
+      "image": "images/panorama-002.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 2.880476047180003,
+        "pitch": 0.1879334193423361,
+        "fov": 1.3982147520078625,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "6054dff5-5445-41a9-aa1c-7019781b2a76",
+          "yaw": 2.997605479639873,
+          "pitch": 0.0845414021575479,
+          "rotation": 270,
+          "targetSceneId": "1a7375b6-e5ba-4d91-9757-6c399f8b4397"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "library-study-area",
+      "siteGroup": "ptar",
+      "siteTitle": "Library Study Area"
+    },
+    {
+      "id": "1dd8dfeb-09a6-4791-95a5-73c2cc83e71b",
+      "title": "12   Library Locker Area",
+      "image": "images/panorama-003.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 3.1259615483745016,
+        "pitch": 0.10245631243378739,
+        "fov": 1.3807152645149754,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "955acb3d-f2c5-4de6-8396-e011816bcb27",
+          "yaw": -2.9970667713428902,
+          "pitch": 0.23549239884214046,
+          "rotation": 315,
+          "targetSceneId": "1a7375b6-e5ba-4d91-9757-6c399f8b4397"
+        },
+        {
+          "id": "76a0adb1-a85a-40a5-ab94-ce959f0003a2",
+          "yaw": 2.2173479345097133,
+          "pitch": 0.216361623188412,
+          "rotation": 180,
+          "targetSceneId": "998adf25-8e79-42f6-8645-fed93fad34d8"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "library-locker-area",
+      "siteGroup": "ptar",
+      "siteTitle": "Ruang Loker Perpustakaan"
+    },
+    {
+      "id": "998adf25-8e79-42f6-8645-fed93fad34d8",
+      "title": "13  Front Hall (Hall Area)",
+      "image": "images/panorama-004.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -0.6814868747305702,
+        "pitch": 0.4613213810047725,
+        "roll": 0,
+        "fov": 1.3807152645149754
+      },
+      "linkHotspots": [
+        {
+          "id": "a7451f0d-8239-471d-aa32-06e3dbfd1373",
+          "yaw": 2.4332781133745627,
+          "pitch": 0.04908786202735982,
+          "rotation": 225,
+          "targetSceneId": "1a7375b6-e5ba-4d91-9757-6c399f8b4397"
+        },
+        {
+          "id": "b6cc9bb9-93ed-462e-9108-c77a8501fea8",
+          "yaw": 1.4651991010566707,
+          "pitch": 0.22801937769050262,
+          "rotation": 270,
+          "targetSceneId": "832dada3-54ff-4a25-a8b4-dad645f57ae2"
+        },
+        {
+          "id": "49b67201-ed92-41f8-8056-88fea247c324",
+          "yaw": 0.2424399716843233,
+          "pitch": 0.09606252861799014,
+          "rotation": 270,
+          "targetSceneId": "5e29d174-ae51-43d9-933a-a1b3f430f0c7"
+        }
+      ],
+      "infoHotspots": [
+        {
+          "id": "134a2751-2dea-4973-90b0-37d591b32553",
+          "yaw": 2.654316604383663,
+          "pitch": 0.3369174980815046,
+          "rotation": 0,
+          "title": "aaa",
+          "text": "aaaa"
+        }
+      ],
+      "siteId": "library-front-hall",
+      "siteGroup": "dewan-titiwangsa",
+      "siteTitle": "Dewan Titiwangsa"
+    },
+    {
+      "id": "5e29d174-ae51-43d9-933a-a1b3f430f0c7",
+      "title": "01   Building Exterior",
+      "image": "images/panorama-005.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 1.714502451284722,
+        "pitch": 0.05042492061744852,
+        "roll": 0,
+        "fov": 1.3807152645149754
+      },
+      "linkHotspots": [
+        {
+          "id": "f4bf500f-6af0-474d-b7ce-adb886334810",
+          "yaw": 2.9800048589176065,
+          "pitch": 0.03240351684988063,
+          "rotation": 270,
+          "targetSceneId": "998adf25-8e79-42f6-8645-fed93fad34d8"
+        },
+        {
+          "id": "afe2b83b-e056-48eb-a39d-399bc3b244a4",
+          "yaw": -0.5396821464592918,
+          "pitch": 0.23599063465523074,
+          "rotation": 270,
+          "targetSceneId": "6e036895-706b-4e68-bbca-ad00d77c874e"
+        },
+        {
+          "id": "1ce556d6-0895-425c-9596-ca82249b7c92",
+          "yaw": 0.7642877590332766,
+          "pitch": 0.09514187933335982,
+          "rotation": 270,
+          "targetSceneId": "b85dc2a7-7d50-4411-9916-909e1dada3e8"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "library-exterior",
+      "siteGroup": "ptar",
+      "siteTitle": "Bangunan Perpustakaan"
+    },
+    {
+      "id": "832dada3-54ff-4a25-a8b4-dad645f57ae2",
+      "title": "05   Courtyard Plaza",
+      "image": "images/panorama-006.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -0.6900063048124441,
+        "pitch": 0.2923695028874196,
+        "roll": 0,
+        "fov": 1.3807152645149754
+      },
+      "linkHotspots": [
+        {
+          "id": "ef24a7e2-735a-4c89-87a5-c8f3c72af5df",
+          "yaw": 0.026619842603537336,
+          "pitch": -0.02449687643346543,
+          "rotation": 270,
+          "targetSceneId": "998adf25-8e79-42f6-8645-fed93fad34d8"
+        },
+        {
+          "id": "5a7fa441-c4e4-454e-a45d-44c29387a9b9",
+          "yaw": -2.9444756920596546,
+          "pitch": 0.06917332235635065,
+          "rotation": 270,
+          "targetSceneId": "c5b7ca38-f679-4b6a-8b50-745f5d508a6c"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "library-courtyard",
+      "siteGroup": "ptar",
+      "siteTitle": "Laman Perpustakaan"
+    },
+    {
+      "id": "6e036895-706b-4e68-bbca-ad00d77c874e",
+      "title": "17   Corridor Entrance",
+      "image": "images/panorama-007.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 1.37542225994682,
+        "pitch": 0.061366930020248844,
+        "roll": 0,
+        "fov": 1.3807152645149754
+      },
+      "linkHotspots": [
+        {
+          "id": "e1b3feef-eaf2-49a7-931f-67e1016f2351",
+          "yaw": 0.9195355503278346,
+          "pitch": 0.3858058123768249,
+          "rotation": 225,
+          "targetSceneId": "5e29d174-ae51-43d9-933a-a1b3f430f0c7"
+        },
+        {
+          "id": "4621dfc7-2eae-446d-9321-28342bac0ed6",
+          "yaw": -3.0586648539041335,
+          "pitch": 0.23221971816109388,
+          "rotation": 270,
+          "targetSceneId": "28e7d6ae-b2bd-4f0c-adc6-61b592ec3d5c"
+        },
+        {
+          "id": "18430564-4791-41ce-baad-48dba7a8d697",
+          "yaw": 1.654937007901533,
+          "pitch": 0.21393637559222256,
+          "rotation": 270,
+          "targetSceneId": "6637af67-88f4-4f58-8f8e-dc3087c8d6f9"
+        },
+        {
+          "id": "95bb824a-e248-4a6e-be2c-6aa2df1073bb",
+          "yaw": -1.5428612161164104,
+          "pitch": 0.22209421961215803,
+          "rotation": 270,
+          "targetSceneId": "57c28877-c44c-4f11-9b10-130d862b7bc2"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "admin-corridor-entrance",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Koridor Masuk Pentadbiran"
+    },
+    {
+      "id": "28e7d6ae-b2bd-4f0c-adc6-61b592ec3d5c",
+      "title": "18   Stairwell Landing",
+      "image": "images/panorama-008.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -0.7866620388762122,
+        "pitch": 0.8076293429630645,
+        "roll": 0,
+        "fov": 1.3807152645149754
+      },
+      "linkHotspots": [
+        {
+          "id": "960273ee-cc29-42fc-a438-96b9ed1bd97a",
+          "yaw": -0.3350297065995278,
+          "pitch": -0.28807319576782575,
+          "rotation": 180,
+          "targetSceneId": "d5949ce1-ccb1-4c2c-b21d-017faa7c5c1d"
+        },
+        {
+          "id": "690f89c8-5c31-4be8-b974-3f1af72e3853",
+          "yaw": -0.2484695320235204,
+          "pitch": 0.486869431138933,
+          "rotation": 270,
+          "targetSceneId": "6e036895-706b-4e68-bbca-ad00d77c874e"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "admin-stairwell",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Tangga Pentadbiran"
+    },
+    {
+      "id": "d5949ce1-ccb1-4c2c-b21d-017faa7c5c1d",
+      "title": "24   Glass Wall Corridor",
+      "image": "images/panorama-009.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 2.11889075973054,
+        "pitch": 0.6826189155151283,
+        "roll": 0,
+        "fov": 1.3807152645149754
+      },
+      "linkHotspots": [
+        {
+          "id": "c80ec55e-d8aa-480b-80e1-fe0bcac2696e",
+          "yaw": 1.7183466803372562,
+          "pitch": 0.18217864090930647,
+          "rotation": 180,
+          "targetSceneId": "28e7d6ae-b2bd-4f0c-adc6-61b592ec3d5c"
+        },
+        {
+          "id": "6f6a3f4a-92ec-49c6-a4b1-ee4b58bd5d29",
+          "yaw": -1.534212285073341,
+          "pitch": 0.31524442178716683,
+          "rotation": 270,
+          "targetSceneId": "7eb2ea5c-b189-484a-956a-d6a6c9c8dd80"
+        },
+        {
+          "id": "7caf81c6-ba2b-42f8-a116-6da9462929fc",
+          "yaw": -2.729633059339566,
+          "pitch": 0.11019486859008687,
+          "rotation": 270,
+          "targetSceneId": "2e50e93a-82db-41e8-8225-a0c1345799e4"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "admin-glass-corridor",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Koridor Kaca"
+    },
+    {
+      "id": "7eb2ea5c-b189-484a-956a-d6a6c9c8dd80",
+      "title": "Inside Pejabat hal ehwal pelajar",
+      "image": "images/panorama-010.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -2.393213100885127,
+        "pitch": 0.48443886277866,
+        "fov": 1.3807152645149754,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "dc78d6a6-7d02-4bf1-ba5f-cca870d3ad95",
+          "yaw": -2.82299444680012,
+          "pitch": 0.41955955504675835,
+          "rotation": 270,
+          "targetSceneId": "d5949ce1-ccb1-4c2c-b21d-017faa7c5c1d"
+        },
+        {
+          "id": "2642199b-6d71-4fd3-add2-ad5dbf889010",
+          "yaw": 1.6347396227774178,
+          "pitch": 0.09234018290154111,
+          "rotation": 270,
+          "targetSceneId": "c8b01739-0b26-41d6-aa17-ae118f458ec9"
+        }
+      ],
+      "infoHotspots": [
+        {
+          "id": "98f51761-e722-4541-803b-713bec4958af",
+          "yaw": -0.30815401490683847,
+          "pitch": 0.07628358457584739,
+          "title": "Bahagian Hal Ehwal Pelajar (HEP)",
+          "text": "Amir Abdul Azim bin Jamaludin, Penolong Pendaftar, is listed for Raub HEP; Dr. Mohd Kamal Azman bin Jusoh is the branch\u2019s Timbalan Rektor for HEP. HEP coordinates student activities and clubs, discipline, financial aid and PTPTN matters, accommodation, health and sports services, and student leadership and development"
+        }
+      ],
+      "siteId": "hep-office",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Pejabat Hal Ehwal Pelajar"
+    },
+    {
+      "id": "6637af67-88f4-4f58-8f8e-dc3087c8d6f9",
+      "title": "Pejabat bendahari",
+      "image": "images/panorama-011.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -0.28745154300630027,
+        "pitch": 0.15142751747229966,
+        "fov": 1.3807152645149754,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "15c7234a-f5ea-460d-b5be-0cc726fce49f",
+          "yaw": 2.4795599152386405,
+          "pitch": 0.28746708264518617,
+          "rotation": 270,
+          "targetSceneId": "6e036895-706b-4e68-bbca-ad00d77c874e"
+        }
+      ],
+      "infoHotspots": [
+        {
+          "id": "aabf8176-75bd-457f-b477-cbcaf8e58491",
+          "yaw": -0.25576890396411933,
+          "pitch": 0.20207488793426975,
+          "title": "Pejabat Bendahari",
+          "text": "Suzana binti Adanan, Penolong Bendahari, is the named Raub officer. The branch management roster lists Ts. Mohd Khairul Izwan bin Mohd J. Makir as Timbalan Bendahari. The office handles campus budgets and allocations, procurement, payments, travel tickets, store items and financial statements."
+        }
+      ],
+      "siteId": "bendahari-office",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Pejabat Bendahari"
+    },
+    {
+      "id": "c8b01739-0b26-41d6-aa17-ae118f458ec9",
+      "title": "Psycologist room",
+      "image": "images/panorama-012.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 1.440818762967,
+        "pitch": 0.1526111937434198,
+        "fov": 1.3807152645149754,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "5d5b6221-5630-45f4-b8bb-68b72c1211a0",
+          "yaw": 0.5279618230527472,
+          "pitch": 0.1589240426334655,
+          "rotation": 180,
+          "targetSceneId": "7eb2ea5c-b189-484a-956a-d6a6c9c8dd80"
+        }
+      ],
+      "infoHotspots": [
+        {
+          "id": "eb460756-934c-4090-b192-304fa996ccfe",
+          "yaw": -0.25498113633063113,
+          "pitch": 0.11937739088286925,
+          "title": "Unit Psikologi dan Kaunseling",
+          "text": "Rosfarhani binti Daud, Pegawai Psikologi Kanan, is listed for the Raub unit. The unit provides individual and group counselling, career guidance, student development and motivation programmes, resume and interview support, and job placement assistance."
+        }
+      ],
+      "siteId": "psychology-room",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Bilik Psikologi"
+    },
+    {
+      "id": "0798a222-bbd2-49d5-a30c-b9e2831a0160",
+      "title": "Coridor 2",
+      "image": "images/panorama-013.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 1.8397522753247806,
+        "pitch": 0.4218795903452808,
+        "fov": 1.3982147520078625,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "0d87f643-76ac-4260-9026-63ee4f4f5242",
+          "yaw": -1.7745614071019133,
+          "pitch": 0.12346039602127057,
+          "rotation": 270,
+          "targetSceneId": "57c28877-c44c-4f11-9b10-130d862b7bc2"
+        },
+        {
+          "id": "528be260-2413-427f-b14e-79af33dc5136",
+          "yaw": 1.5930476951199761,
+          "pitch": 0.08775613173706631,
+          "rotation": 0,
+          "targetSceneId": "e1074bd3-25d6-451d-bf87-d522979ca797"
+        },
+        {
+          "id": "c2ec81b6-0235-417b-888d-c6fd17440f40",
+          "yaw": -0.38170934130590695,
+          "pitch": 0.2462619495872218,
+          "rotation": 270,
+          "targetSceneId": "fb5a5564-404c-446f-bb87-1ed724701083"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "coridor-2",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Coridor 2"
+    },
+    {
+      "id": "57c28877-c44c-4f11-9b10-130d862b7bc2",
+      "title": "Coridor 1",
+      "image": "images/panorama-014.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -2.0778473395024157,
+        "pitch": 0.11356042036753244,
+        "roll": 0,
+        "fov": 1.3807152645149754
+      },
+      "linkHotspots": [
+        {
+          "id": "5ab968d4-6e79-4968-8d06-06c10c2e9624",
+          "yaw": 0.7231969787164481,
+          "pitch": 0.10501970493465151,
+          "rotation": 270,
+          "targetSceneId": "0798a222-bbd2-49d5-a30c-b9e2831a0160"
+        },
+        {
+          "id": "c1c33f0b-beb8-470e-b346-cf3e6fda74e5",
+          "yaw": -2.4264400264680894,
+          "pitch": 0.22513675743809003,
+          "rotation": 270,
+          "targetSceneId": "6e036895-706b-4e68-bbca-ad00d77c874e"
+        },
+        {
+          "id": "ed99728b-c391-40d9-8a03-9e92e7a31937",
+          "yaw": -0.9283107291373796,
+          "pitch": 0.31954248402639074,
+          "rotation": 270,
+          "targetSceneId": "144c7932-0074-448f-8b69-6c38ec9a3da0"
+        }
+      ],
+      "infoHotspots": [
+        {
+          "id": "6e5fe9a8-3a2a-4b0b-b238-d098a39e94ef",
+          "yaw": -0.9606942478693377,
+          "pitch": 0.5036321642729629,
+          "title": "Bahagian Infostruktur (InfoTech/ICT)",
+          "text": "Mohammad Hazrin bin Othman, Pegawai Teknologi Maklumat, is the Raub officer listed. The unit manages ICT infrastructure and services, computer labs, IT equipment, hardware and software, and ICT purchases for the campus."
+        }
+      ],
+      "siteId": "coridor-1",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Coridor 1"
+    },
+    {
+      "id": "e1074bd3-25d6-451d-bf87-d522979ca797",
+      "title": "Kaunter Pejabat",
+      "image": "images/panorama-015.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -0.2210053079727068,
+        "pitch": 0.2757829798972704,
+        "fov": 1.3982147520078625,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "e7cc4e5e-bae2-4e08-a621-dd1c41a3e44f",
+          "yaw": 2.5521662334616027,
+          "pitch": 0.09201536642133235,
+          "rotation": 180,
+          "targetSceneId": "0798a222-bbd2-49d5-a30c-b9e2831a0160"
+        },
+        {
+          "id": "81b6b52c-5798-4dbe-b4ba-e4bb50d4877c",
+          "yaw": 3.121627322600064,
+          "pitch": 0.19660951512691227,
+          "rotation": 270,
+          "targetSceneId": "5e393459-5686-4394-836f-01fd18a99837"
+        },
+        {
+          "id": "d2b5a93e-9c48-45c7-8ef3-288857d15671",
+          "yaw": -0.0972198838624827,
+          "pitch": 0.23782325966951667,
+          "rotation": 0,
+          "targetSceneId": "b85dc2a7-7d50-4411-9916-909e1dada3e8"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "kaunter-pejabat",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Kaunter Pejabat"
+    },
+    {
+      "id": "a63f7cb7-901d-4674-b05e-e556dadca2cc",
+      "title": "inside Hal ehwal Akademik",
+      "image": "images/panorama-016.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -2.5741783992452767,
+        "pitch": -0.2307572162235676,
+        "fov": 1.3982147520078625,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "f35fd0bc-45ec-4340-b8a8-eecb7d6065d8",
+          "yaw": -2.0718630631229225,
+          "pitch": 0.38908969619208733,
+          "rotation": 270,
+          "targetSceneId": "5e393459-5686-4394-836f-01fd18a99837"
+        }
+      ],
+      "infoHotspots": [
+        {
+          "id": "458434b4-58bc-4227-b215-b92885a7b874",
+          "yaw": 1.3923285846780349,
+          "pitch": -0.09593444724784028,
+          "title": "Hal Ehwal Akademik",
+          "text": "Raub office lead listed: Siti Nur Aishah binti Mohd Suhaimi, Penolong Pendaftar. Branch-level HEA lead: Prof. Madya Dr. Hjh Nazirah binti Ramli, Timbalan Rektor HEA. The unit manages student records and admissions, academic administration, course registration issues, exam schedules and results, convocation, and teaching and learning support. It also assists the Heads of Academic Centres and programme and course coordinators. Its service targets include activating new students\u2019 status in SIMS within two days, resolving course registration issues within seven working days, and issuing final exam timetables seven days before exams."
+        }
+      ],
+      "siteId": "academic-office",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Hal Ehwal Akademik"
+    },
+    {
+      "id": "2e50e93a-82db-41e8-8225-a0c1345799e4",
+      "title": "Pejabat penolong rektor",
+      "image": "images/panorama-017.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 1.7335247741269946,
+        "pitch": 0.38047132202669864,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "08c6bc49-a1a7-405a-bc5f-5db9a396c139",
+          "yaw": 1.8260145936542767,
+          "pitch": 0.11847458323008908,
+          "rotation": 270,
+          "targetSceneId": "d5949ce1-ccb1-4c2c-b21d-017faa7c5c1d"
+        },
+        {
+          "id": "6e0ddf67-2691-440f-b2a3-c10eeb176b66",
+          "yaw": -1.2991718109721813,
+          "pitch": 0.06835268601021838,
+          "rotation": 270,
+          "targetSceneId": "5e393459-5686-4394-836f-01fd18a99837"
+        },
+        {
+          "id": "1586147d-17cb-4233-9915-3936a2d65b0f",
+          "yaw": 0.1814813296719482,
+          "pitch": 0.1577013776466245,
+          "rotation": 270,
+          "targetSceneId": "69b41ddf-e57b-4b67-accd-51090d55abbd"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "penolong-rektor-office",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Pejabat Penolong Rektor"
+    },
+    {
+      "id": "fb5a5564-404c-446f-bb87-1ed724701083",
+      "title": "Inside Pejabat pentadbiran",
+      "image": "images/panorama-018.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 1.2852061402889436,
+        "pitch": 0.6785949500237667,
+        "fov": 1.3982147520078625,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "55f4ee6f-0694-4ad7-b7e9-58fd73de749b",
+          "yaw": 1.4824019500008525,
+          "pitch": 0.29709480292713764,
+          "rotation": 270,
+          "targetSceneId": "0798a222-bbd2-49d5-a30c-b9e2831a0160"
+        }
+      ],
+      "infoHotspots": [
+        {
+          "id": "ab7da3f0-0a4a-429f-870a-95e42c85e9f4",
+          "yaw": -2.4988818688145287,
+          "pitch": 0.06984215294609619,
+          "title": "Pejabat Pentadbiran",
+          "text": "Sazalina binti Ismail, Penolong Pendaftar, is the officer listed for the unit. It manages staff matters and development, general administration, staff leave and records, and campus vehicle requests"
+        }
+      ],
+      "siteId": "admin-office",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Pejabat Pentadbiran"
+    },
+    {
+      "id": "5e393459-5686-4394-836f-01fd18a99837",
+      "title": "Naik Lif",
+      "image": "images/panorama-019.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -2.4737000603634627,
+        "pitch": 0.737211116278381,
+        "fov": 1.3989950224685592,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "bcd13ca9-ba32-4993-bacf-9833d28505ae",
+          "yaw": 2.474432378282801,
+          "pitch": 0.3990117244763862,
+          "rotation": 90,
+          "targetSceneId": "e1074bd3-25d6-451d-bf87-d522979ca797"
+        },
+        {
+          "id": "3d109166-c1d7-4df8-9029-bc4c51a5f964",
+          "yaw": 0.4271253378715407,
+          "pitch": 0.24511008430542347,
+          "rotation": 0,
+          "targetSceneId": "a63f7cb7-901d-4674-b05e-e556dadca2cc"
+        },
+        {
+          "id": "8404687f-834f-492a-a3a4-c37000498c2d",
+          "yaw": -0.016191486461845983,
+          "pitch": 0.0988319368041779,
+          "rotation": 270,
+          "targetSceneId": "2e50e93a-82db-41e8-8225-a0c1345799e4"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "naik-lif",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Naik Lif"
+    },
+    {
+      "id": "b85dc2a7-7d50-4411-9916-909e1dada3e8",
+      "title": "02 Covered Walkway 3",
+      "image": "campus-v2/panorama-020.jpg",
+      "imageWidth": 11520,
+      "initialViewParameters": {
+        "yaw": 0.715479717785108,
+        "pitch": 0.15703859678900578,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "4a0764e1-cbc2-49f9-bfef-5ee1cfc082ab",
+          "yaw": 2.5700833508774075,
+          "pitch": -0.022606542999135115,
+          "rotation": 270,
+          "targetSceneId": "5e29d174-ae51-43d9-933a-a1b3f430f0c7"
+        },
+        {
+          "id": "06f33a54-2162-4cb2-93f6-234c75ecc079",
+          "yaw": -1.3694266356634053,
+          "pitch": 0.02665600221372344,
+          "rotation": 0,
+          "targetSceneId": "e1074bd3-25d6-451d-bf87-d522979ca797"
+        },
+        {
+          "id": "50d8db6d-662f-44a8-b30a-b5785efae40e",
+          "yaw": -0.09088441292841054,
+          "pitch": 0.2357779669056299,
+          "rotation": 270,
+          "targetSceneId": "837b8030-b4bc-4020-bcd7-94f1bc935c52"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "b85dc2a7-7d50-4411-9916-909e1dada3e8",
+      "siteGroup": "kampus",
+      "siteTitle": "Covered Walkway 3"
+    },
+    {
+      "id": "837b8030-b4bc-4020-bcd7-94f1bc935c52",
+      "title": "02 Covered Walkway 1",
+      "image": "campus-v2/panorama-021.jpg",
+      "imageWidth": 11520,
+      "initialViewParameters": {
+        "yaw": -3.1030830180788325,
+        "pitch": -0.24692279315488008,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "aebc64b2-5e18-49e1-8dab-475343c14360",
+          "yaw": -2.823614303353578,
+          "pitch": -0.06001119871401883,
+          "rotation": 270,
+          "targetSceneId": "b85dc2a7-7d50-4411-9916-909e1dada3e8"
+        },
+        {
+          "id": "1f8fab64-a18c-4df6-b2e6-90a536363170",
+          "yaw": -0.2512309481693755,
+          "pitch": 0.07970628417704084,
+          "rotation": 180,
+          "targetSceneId": "912976c2-6c09-4123-92c8-9cadde4e3568"
+        },
+        {
+          "id": "eb4699cb-4951-43a5-b168-e733966c04de",
+          "yaw": 1.4566126587064865,
+          "pitch": 0.0555933704522662,
+          "rotation": 270,
+          "targetSceneId": "c5b7ca38-f679-4b6a-8b50-745f5d508a6c"
+        },
+        {
+          "id": "087d919b-9b4e-40b3-805f-ab3869f7b734",
+          "yaw": 0.6964803655414755,
+          "pitch": 0.11903750096226418,
+          "rotation": 270,
+          "targetSceneId": "dd4f13c6-f2e5-428e-9d4e-f093f92fe376"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "837b8030-b4bc-4020-bcd7-94f1bc935c52",
+      "siteGroup": "kampus",
+      "siteTitle": "Covered Walkway 1"
+    },
+    {
+      "id": "912976c2-6c09-4123-92c8-9cadde4e3568",
+      "title": "08 Car Park 1",
+      "image": "campus-v2/panorama-022.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 2.6787245128155597,
+        "pitch": -0.05999590808902511,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "25485f5c-94f5-48c5-9233-2f51f87618cc",
+          "yaw": 3.0459282475579252,
+          "pitch": -0.010435544549459053,
+          "rotation": 270,
+          "targetSceneId": "837b8030-b4bc-4020-bcd7-94f1bc935c52"
+        },
+        {
+          "id": "28a83955-2ed4-4714-b351-4de416e37ffc",
+          "yaw": 0.32916494187071876,
+          "pitch": 0.05817925953042824,
+          "rotation": 180,
+          "targetSceneId": "ea480ffd-7e50-44af-8b79-24412167ae2a"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "912976c2-6c09-4123-92c8-9cadde4e3568",
+      "siteGroup": "kampus",
+      "siteTitle": "Car Park 1"
+    },
+    {
+      "id": "c5b7ca38-f679-4b6a-8b50-745f5d508a6c",
+      "title": "09 Campus Square 1",
+      "image": "campus-v2/panorama-023.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -0.44786183384247735,
+        "pitch": 0.3468900700738988,
+        "fov": 1.3982147520078625,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "ddf540d3-dabf-47c4-8f21-db7be464ec79",
+          "yaw": 1.4114990586719216,
+          "pitch": 0.08944413200098467,
+          "rotation": 270,
+          "targetSceneId": "832dada3-54ff-4a25-a8b4-dad645f57ae2"
+        },
+        {
+          "id": "8f9e083f-202d-4101-997e-273ddefbc120",
+          "yaw": 3.0208067698651924,
+          "pitch": 0.130309637450587,
+          "rotation": 270,
+          "targetSceneId": "837b8030-b4bc-4020-bcd7-94f1bc935c52"
+        },
+        {
+          "id": "b368a2ee-f05a-4a3b-9bf0-9f13067ca222",
+          "yaw": -0.02241454979006363,
+          "pitch": 0.029766747182080167,
+          "rotation": 270,
+          "targetSceneId": "587661f6-4313-4949-aa93-1f63658ea55b"
+        },
+        {
+          "id": "dba0969c-eeb7-40b0-b500-46208cf5b493",
+          "yaw": -1.6357139088981363,
+          "pitch": 0.12330348566463911,
+          "rotation": 270,
+          "targetSceneId": "2c73fda8-4670-4056-bb1b-ca041509667b"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "c5b7ca38-f679-4b6a-8b50-745f5d508a6c",
+      "siteGroup": "kampus",
+      "siteTitle": "Campus Square 1"
+    },
+    {
+      "id": "587661f6-4313-4949-aa93-1f63658ea55b",
+      "title": "09 Campus Square 2",
+      "image": "campus-v2/panorama-024.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 2.1214821489425946,
+        "pitch": 0.35990747026153436,
+        "fov": 1.3982147520078625,
+        "roll": 0
+      },
+      "linkHotspots": [
+        {
+          "id": "bd91b00f-14f2-428d-b6f4-b8d5bf969dd8",
+          "yaw": 2.395112213060292,
+          "pitch": 0.10270552490051799,
+          "rotation": 270,
+          "targetSceneId": "c5b7ca38-f679-4b6a-8b50-745f5d508a6c"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "587661f6-4313-4949-aa93-1f63658ea55b",
+      "siteGroup": "kampus",
+      "siteTitle": "Campus Square 2"
+    },
+    {
+      "id": "2c73fda8-4670-4056-bb1b-ca041509667b",
+      "title": "06   Covered Walkway",
+      "image": "campus-v2/panorama-025.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -1.324012717863269,
+        "pitch": 0.10758290279968108,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "fa1f7719-3cb7-4fdb-960d-6e4eaf315dc9",
+          "yaw": -3.0637492236640718,
+          "pitch": 0.05617535082688718,
+          "rotation": 270,
+          "targetSceneId": "587661f6-4313-4949-aa93-1f63658ea55b"
+        },
+        {
+          "id": "43e1267a-15e2-43e8-a548-8928da6a6067",
+          "yaw": -1.5557228685030928,
+          "pitch": 0.13378241136039293,
+          "rotation": 270,
+          "targetSceneId": "dd4f13c6-f2e5-428e-9d4e-f093f92fe376"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "2c73fda8-4670-4056-bb1b-ca041509667b",
+      "siteGroup": "kampus",
+      "siteTitle": "Covered Walkway"
+    },
+    {
+      "id": "dd4f13c6-f2e5-428e-9d4e-f093f92fe376",
+      "title": "07   Atrium Seating",
+      "image": "campus-v2/panorama-026.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 1.5164267054476976,
+        "pitch": 0.12350126652839677,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "124fcdb1-2a86-406b-92b6-b7e10c7a384c",
+          "yaw": -2.9919549450688745,
+          "pitch": 0.1413845913956262,
+          "rotation": 270,
+          "targetSceneId": "2c73fda8-4670-4056-bb1b-ca041509667b"
+        },
+        {
+          "id": "4b84adb3-93ed-46f0-b7e9-9fc776f1ed17",
+          "yaw": -0.9922536327543092,
+          "pitch": 0.054793306213460014,
+          "rotation": 270,
+          "targetSceneId": "837b8030-b4bc-4020-bcd7-94f1bc935c52"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "dd4f13c6-f2e5-428e-9d4e-f093f92fe376",
+      "siteGroup": "kampus",
+      "siteTitle": "Atrium Seating"
+    },
+    {
+      "id": "69b41ddf-e57b-4b67-accd-51090d55abbd",
+      "title": "10 EKSA Corner 1",
+      "image": "campus-v2/panorama-027.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 0.5759364815216124,
+        "pitch": 0.0950659049914595,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "85078fca-0170-44b1-85e7-073713f08461",
+          "yaw": 0.6926245326770051,
+          "pitch": 0.3555035604606296,
+          "rotation": 270,
+          "targetSceneId": "2e50e93a-82db-41e8-8225-a0c1345799e4"
+        }
+      ],
+      "infoHotspots": [
+        {
+          "id": "4e0d094e-6700-4a89-9761-0686c1f831fd",
+          "yaw": -2.614617694703721,
+          "pitch": 0.04023111545020264,
+          "title": "Pejabat Penolong Rektor",
+          "text": "The named officer is Dr. Saharani bin Abdul Rashid, Penolong Rektor. Its listed work includes coordinating Raub\u2019s corporate image and community relations, handling banner requests, routing sponsorship requests to Pejabat Rektor, directing complaints to the responsible unit, and coordinating campus website updates and local media coverage."
+        }
+      ],
+      "siteId": "69b41ddf-e57b-4b67-accd-51090d55abbd",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "EKSA Corner 1"
+    },
+    {
+      "id": "144c7932-0074-448f-8b69-6c38ec9a3da0",
+      "title": "02   Office Workspace",
+      "image": "campus-v2/panorama-028.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 3.1180132278239565,
+        "pitch": 0.228133779208191,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "aa94dd36-ae2a-46d6-b446-4ad36afddce4",
+          "yaw": -2.4830603194440286,
+          "pitch": 0.32497481510712234,
+          "rotation": 180,
+          "targetSceneId": "57c28877-c44c-4f11-9b10-130d862b7bc2"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "144c7932-0074-448f-8b69-6c38ec9a3da0",
+      "siteGroup": "bahagian-pengurusan",
+      "siteTitle": "Office Workspace"
+    },
+    {
+      "id": "30fb5dc4-8b76-40ce-ac63-4b45568e0150",
+      "title": "37   Large Interior Hall",
+      "image": "campus-v2/panorama-029.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -2.8204670276517607,
+        "pitch": 0.07402314173128488,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "0d31ee73-7aec-46be-9a08-1a81b3038a8a",
+          "yaw": -3.077895889136487,
+          "pitch": 0.03593393728617755,
+          "rotation": 270,
+          "targetSceneId": "dde58c68-0329-437a-83b9-654fe03285e0"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "30fb5dc4-8b76-40ce-ac63-4b45568e0150",
+      "siteGroup": "pusat-islam",
+      "siteTitle": "Large Interior Hall"
+    },
+    {
+      "id": "dde58c68-0329-437a-83b9-654fe03285e0",
+      "title": "04 Pusat Islam 1",
+      "image": "campus-v2/panorama-030.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -0.7687556613428566,
+        "pitch": 0.2168930884935314,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "1f32dc08-d5ee-4160-8a6a-975888927075",
+          "yaw": 0.3595030817928162,
+          "pitch": 0.09792682888395987,
+          "rotation": 270,
+          "targetSceneId": "30fb5dc4-8b76-40ce-ac63-4b45568e0150"
+        },
+        {
+          "id": "def6a6d9-6a84-4b19-8162-233601c6f5e2",
+          "yaw": -1.7160978709228143,
+          "pitch": 0.047401982371148677,
+          "rotation": 0,
+          "targetSceneId": "a9c29b3d-b4c8-4768-afe4-e866e9b12133"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "dde58c68-0329-437a-83b9-654fe03285e0",
+      "siteGroup": "pusat-islam",
+      "siteTitle": "Pusat Islam 1"
+    },
+    {
+      "id": "a9c29b3d-b4c8-4768-afe4-e866e9b12133",
+      "title": "06 Student Shops 1",
+      "image": "campus-v2/panorama-031.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -2.2412590850177896,
+        "pitch": 0.12774592093629522,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "19637330-386f-4a45-850b-b50bc66f1bc7",
+          "yaw": -1.7177977692799153,
+          "pitch": -0.00786427220344521,
+          "rotation": 270,
+          "targetSceneId": "dde58c68-0329-437a-83b9-654fe03285e0"
+        },
+        {
+          "id": "7bc19b41-5dc1-4200-bfbb-7781f6d637c7",
+          "yaw": -0.5124947012937433,
+          "pitch": 0.08777823971785104,
+          "rotation": 270,
+          "targetSceneId": "a85a2823-06ab-42c4-9ec4-fadd3195d4d9"
+        },
+        {
+          "id": "7111a09a-d2cf-43d7-86a6-275a9c985c84",
+          "yaw": -2.978656745700297,
+          "pitch": 0.005718436100579538,
+          "rotation": 270,
+          "targetSceneId": "3cb5affa-6ff2-4260-9038-f5327edebda4"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "a9c29b3d-b4c8-4768-afe4-e866e9b12133",
+      "siteGroup": "kampus",
+      "siteTitle": "Student Shops 1"
+    },
+    {
+      "id": "a85a2823-06ab-42c4-9ec4-fadd3195d4d9",
+      "title": "07 Campus Corridor 1",
+      "image": "campus-v2/panorama-032.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 2.1075459831584276,
+        "pitch": 0.22305361123369138,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "b02b5092-35b9-4682-83aa-9d74b4c99b38",
+          "yaw": 2.183191222559664,
+          "pitch": 0.06994951689949502,
+          "rotation": 270,
+          "targetSceneId": "a9c29b3d-b4c8-4768-afe4-e866e9b12133"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "a85a2823-06ab-42c4-9ec4-fadd3195d4d9",
+      "siteGroup": "kampus",
+      "siteTitle": "Campus Corridor 1"
+    },
+    {
+      "id": "3cb5affa-6ff2-4260-9038-f5327edebda4",
+      "title": "01 Campus Building 2",
+      "image": "campus-v2/panorama-033.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 2.8410147735345816,
+        "pitch": 0.027919438584861567,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "62bcc859-6fbb-40cb-994b-91e0dc9bf54c",
+          "yaw": 0.9634696649153565,
+          "pitch": 0.0822460243884322,
+          "rotation": 270,
+          "targetSceneId": "a9c29b3d-b4c8-4768-afe4-e866e9b12133"
+        },
+        {
+          "id": "4eb867a2-c1a7-4b57-8b61-3130ffc86999",
+          "yaw": -1.1966744567328256,
+          "pitch": 0.007902691072819934,
+          "rotation": 270,
+          "targetSceneId": "30fb5dc4-8b76-40ce-ac63-4b45568e0150"
+        },
+        {
+          "id": "afcbcaff-894f-4620-b8b0-69f91d47469b",
+          "yaw": 2.5979560028737074,
+          "pitch": 0.12637584146031422,
+          "rotation": 270,
+          "targetSceneId": "b12c0589-4347-4922-b33f-45d9a484a7e6"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "3cb5affa-6ff2-4260-9038-f5327edebda4",
+      "siteGroup": "kampus",
+      "siteTitle": "Campus Building 2"
+    },
+    {
+      "id": "b12c0589-4347-4922-b33f-45d9a484a7e6",
+      "title": "02 Covered Walkway 4",
+      "image": "campus-v2/panorama-034.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": 2.0952731552336488,
+        "pitch": 0.22922819561258834,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "c3f97a30-5ce7-47e9-88b9-9ee52c7aae3e",
+          "yaw": 0.004824106036526388,
+          "pitch": 0.0871472015001622,
+          "rotation": 270,
+          "targetSceneId": "3cb5affa-6ff2-4260-9038-f5327edebda4"
+        },
+        {
+          "id": "4d3946e7-4867-4203-9894-3fbf32032def",
+          "yaw": -1.4362433514313224,
+          "pitch": 0.0768568870022257,
+          "rotation": 180,
+          "targetSceneId": "c32d65b6-e741-4e76-8af8-d3785f2769a8"
+        },
+        {
+          "id": "747a7c81-0697-4cbe-8fd8-ee8305190952",
+          "yaw": -3.1392071473961813,
+          "pitch": 0.07885415614386204,
+          "rotation": 270,
+          "targetSceneId": "fcb5141a-3739-428d-af25-ef1ce567ab57"
+        },
+        {
+          "id": "1c860040-d36f-4cb7-ad77-df2a3f351931",
+          "yaw": 2.0613165953731425,
+          "pitch": 0.021356249735450916,
+          "rotation": 270,
+          "targetSceneId": "ea480ffd-7e50-44af-8b79-24412167ae2a"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "b12c0589-4347-4922-b33f-45d9a484a7e6",
+      "siteGroup": "kampus",
+      "siteTitle": "Covered Walkway 4"
+    },
+    {
+      "id": "c32d65b6-e741-4e76-8af8-d3785f2769a8",
+      "title": "01 Campus Building 3",
+      "image": "campus-v2/panorama-035.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -2.629485748717439,
+        "pitch": 0.2931344522755861,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "3698fbba-a7fb-422e-85d0-258d0b7638e8",
+          "yaw": -2.934020893725199,
+          "pitch": 0.07399546229950005,
+          "rotation": 0,
+          "targetSceneId": "b12c0589-4347-4922-b33f-45d9a484a7e6"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "c32d65b6-e741-4e76-8af8-d3785f2769a8",
+      "siteGroup": "unit-kesihatan",
+      "siteTitle": "Campus Building 3"
+    },
+    {
+      "id": "fcb5141a-3739-428d-af25-ef1ce567ab57",
+      "title": "05 Cafeteria 1",
+      "image": "campus-v2/panorama-036.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -2.7718401976165925,
+        "pitch": 0.1399252411773091,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "54c29b54-2afc-4aef-80b6-1d55c4042ee1",
+          "yaw": 3.039048713410468,
+          "pitch": 0.013752510513391769,
+          "rotation": 180,
+          "targetSceneId": "b12c0589-4347-4922-b33f-45d9a484a7e6"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "fcb5141a-3739-428d-af25-ef1ce567ab57",
+      "siteGroup": "medan-selera",
+      "siteTitle": "Cafeteria 1"
+    },
+    {
+      "id": "ea480ffd-7e50-44af-8b79-24412167ae2a",
+      "title": "01 Campus Building 4",
+      "image": "campus-v2/panorama-037.jpg",
+      "imageWidth": 7680,
+      "initialViewParameters": {
+        "yaw": -1.2267985068118126,
+        "pitch": -0.1406611875939454,
+        "roll": 0,
+        "fov": 1.3982147520078625
+      },
+      "linkHotspots": [
+        {
+          "id": "7effd827-93fd-43db-a4f4-3781f1ad15af",
+          "yaw": -2.702198247502011,
+          "pitch": 0.06549964364037919,
+          "rotation": 270,
+          "targetSceneId": "912976c2-6c09-4123-92c8-9cadde4e3568"
+        }
+      ],
+      "infoHotspots": [],
+      "siteId": "ea480ffd-7e50-44af-8b79-24412167ae2a",
+      "siteGroup": "kolej-mat-kilau-1",
+      "siteTitle": "Campus Building 4"
+    }
+  ]
+}

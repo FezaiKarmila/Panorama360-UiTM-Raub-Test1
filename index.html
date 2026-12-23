@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#54105f">
+  <title>VirtualTour360 UiTM Raub — Prototype Test</title>
+  <link rel="stylesheet" href="./styles.css?v=campus-3">
+</head>
+<body>
+  <section id="home" class="home" aria-label="Menu utama">
+    <div class="home-inner">
+      <header class="home-brand">
+        <img src="./figma-assets/uitm-cawangan-pahang.png" alt="UiTM Cawangan Pahang, Kampus Raub">
+        <img class="evolusi-logo" src="./figma-assets/evolusi-dekad.png" alt="Evolusi Dekad UiTM">
+      </header>
+      <main class="home-main">
+        <div class="home-copy">
+          <img class="project-logo" src="./figma-assets/virtualtour360-brand.png" alt="VirtualTour360 di UiTM Raub">
+          <img class="home-tagline" src="./figma-assets/jelajah-tagline.png" alt="Jom jelajah UiTM Raub! Kampus · Ilmu · Masa Depan">
+          <h1 class="visually-hidden">UiTM Raub</h1>
+          <p class="home-description">Terokai ruang kampus melalui peta interaktif dan panorama 360°.</p>
+        </div>
+        <div class="menu-actions">
+          <button id="start-tour" class="primary-button home-action" type="button">Mula Jelajah</button>
+          <button id="open-saved" class="home-action secondary" type="button">Lokasi Disimpan</button>
+          <button id="open-tutorial" class="home-action tutorial" type="button">Tutorial</button>
+        </div>
+      </main>
+      <footer class="home-footer"><span>UiTM Cawangan Pahang · Kampus Raub</span><strong>UiTM di hatiku <i aria-hidden="true">♥</i></strong></footer>
+    </div>
+  </section>
+  <section id="campus-map-screen" class="campus-map-screen" aria-label="Peta interaktif UiTM Raub" hidden>
+    <aside class="campus-map-panel" aria-label="Senarai lokasi kampus">
+      <header class="campus-map-header">
+        <div class="map-header-brand">
+          <button id="map-back-home" class="map-back-button" type="button" aria-label="Kembali ke menu utama"><span aria-hidden="true">←</span></button>
+          <div class="campus-map-mark"><img src="./figma-assets/uitm-crest-mark.png" alt="Lambang UiTM"></div>
+          <div class="map-header-wordmark"><strong>UiTM Raub</strong><small>Peta kampus</small></div>
+        </div>
+        <button id="map-list-toggle" class="map-list-toggle" type="button" aria-expanded="false" aria-controls="map-panel-body"><span aria-hidden="true">☰</span><span>Lokasi</span><span id="map-list-toggle-count" class="map-list-toggle-count">10</span></button>
+      </header>
+      <div id="map-panel-body" class="map-panel-body">
+        <div class="map-panel-title"><h1>Lokasi kampus</h1><p>Pilih lokasi yang mempunyai panorama 360°.</p></div>
+        <label class="map-search-label" for="map-location-search"><span aria-hidden="true">⌕</span><input id="map-location-search" class="map-search-input" type="search" aria-label="Cari lokasi kampus" placeholder="Cari lokasi kampus…" autocomplete="off"></label>
+        <div class="map-filter-row" role="group" aria-label="Tapis lokasi">
+          <button class="map-filter-button is-selected" data-map-filter="all" type="button">Semua <span class="map-filter-count">10</span></button>
+          <button class="map-filter-button" data-map-filter="kolej" type="button">Kolej <span class="map-filter-count">2</span></button>
+          <button class="map-filter-button" data-map-filter="akademik" type="button">Akademik <span class="map-filter-count">2</span></button>
+          <button class="map-filter-button" data-map-filter="kemudahan" type="button">Kemudahan <span class="map-filter-count">6</span></button>
+        </div>
+        <div id="map-location-list" class="map-location-list" aria-label="Lokasi kampus" aria-live="polite"></div>
+        <section id="map-selected-detail" class="map-selected-detail" aria-live="polite" aria-label="Maklumat lokasi dipilih" hidden>
+          <img id="map-selected-icon" src="./figma-assets/map-icons/2.png" alt="">
+          <div class="map-selected-copy">
+            <strong id="map-selected-name"></strong>
+            <small id="map-selected-type"></small>
+            <small id="map-selected-status"></small>
+          </div>
+          <button id="map-open-scene" class="map-open-scene" type="button">Buka panorama</button>
+        </section>
+        <div class="map-panel-footer"><span aria-hidden="true"></span><span>Pilih pin, seret peta atau gunakan kawalan zum.</span></div>
+      </div>
+    </aside>
+    <div class="campus-map-stage">
+      <div class="campus-map-canvas">
+        <img class="campus-map-aerial" src="./figma-assets/campus-map-figma-source.png" alt="Imej udara Kampus UiTM Cawangan Pahang, Raub">
+        <div id="campus-map-markers" class="campus-map-markers" aria-label="Pin lokasi kampus"></div>
+      </div>
+      <div class="map-zoom-controls" role="group" aria-label="Kawalan zum peta">
+        <button id="map-zoom-in" type="button" aria-label="Zum masuk">+</button>
+        <button id="map-zoom-out" type="button" aria-label="Zum keluar">−</button>
+        <button id="map-zoom-reset" type="button" aria-label="Tetapkan semula peta">↺</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="tutorial-guide" class="tutorial-guide" aria-live="polite" hidden>
+    <div class="spotlight" aria-hidden="true"></div>
+    <div class="tutorial-guide-card" role="group" aria-labelledby="tutorial-guide-title">
+      <div class="tutorial-guide-meta">
+        <span id="tutorial-guide-count"></span>
+        <button id="tutorial-guide-skip" class="tutorial-guide-skip" type="button">Langkau</button>
+      </div>
+      <h2 id="tutorial-guide-title"></h2>
+      <p id="tutorial-guide-copy"></p>
+      <button id="tutorial-guide-continue" class="tutorial-guide-continue" type="button"></button>
+    </div>
+  </section>
+
+  <main id="tour" class="tour" aria-label="Jelajah panorama UiTM Raub" hidden>
+    <aside id="sidebar" class="sidebar" aria-label="Carian dan misi jelajah" aria-hidden="true" inert>
+      <header class="sidebar-header">
+        <h2>Pilih lokasi</h2>
+        <button id="close-sidebar" class="icon-button sidebar-close" type="button" aria-label="Tutup senarai lokasi">×</button>
+      </header>
+      <div class="sidebar-content">
+        <div class="sidebar-main">
+          <section class="scene-summary" aria-live="polite">
+            <div class="scene-summary-photo">
+              <img id="drawer-current-thumb" class="scene-summary-image" src="./dataran-360.jpg" alt="">
+            </div>
+            <div class="scene-summary-copy">
+              <span class="scene-current-badge"><span class="scene-current-dot" aria-hidden="true"></span>Lokasi semasa</span>
+              <div class="scene-eyebrow"><span class="scene-dot" aria-hidden="true"></span><span id="scene-category">KAMPUS RAUB</span><span class="scene-degree">360°</span></div>
+              <h2 id="scene-title">Dataran &amp; Parkir Utama</h2>
+              <p id="scene-subtitle">Titik permulaan jelajah kampus.</p>
+            </div>
+          </section>
+          <section class="search-section" aria-label="Carian lokasi">
+            <label class="search-label" for="location-search"><input id="location-search" class="search-input" type="search" aria-label="Cari lokasi" placeholder="Cari lokasi…" autocomplete="off"></label>
+            <div class="category-row" role="group" aria-label="Kategori lokasi">
+              <button class="category-button is-selected" data-category="Semua" type="button">Semua</button>
+              <button class="category-button" data-category="Perpustakaan" type="button">Perpustakaan</button>
+              <button class="category-button" data-category="Bahagian Pengurusan" type="button">Pentadbiran</button>
+              <button class="category-button" data-category="Kampus" type="button">Kampus</button>
+            </div>
+            <div id="location-list" class="location-list" aria-live="polite"></div>
+          </section>
+        </div>
+        <div class="sidebar-rail">
+          <section class="mission-card" aria-live="polite">
+            <div class="mission-head"><div><span class="eyebrow">SCAVENGER HUNT</span><strong id="mission-count" class="mission-count"></strong></div><button class="hunt-link" id="drawer-missions" type="button">Misi &amp; lencana</button></div>
+            <p id="mission-clue" class="mission-clue"></p>
+          </section>
+          <button id="drawer-return" class="drawer-return-button" type="button">Kembali ke Panorama</button>
+          <footer class="sidebar-footer"><img src="./uitm-raub-logo.svg" alt=""><strong>UiTM di hatiku <i aria-hidden="true">♥</i></strong></footer>
+        </div>
+      </div>
+    </aside>
+    <button id="drawer-scrim" class="scrim" type="button" aria-label="Tutup panel lokasi" hidden></button>
+    <section id="viewer" class="viewer" aria-label="Panorama 360 darjah">
+      <div id="marzipano-pano" hidden aria-label="Scene panorama 360 darjah"></div>
+      <canvas id="pano-canvas" aria-label="Seret atau sentuh panorama untuk melihat sekeliling"></canvas>
+      <div class="viewer-shade" aria-hidden="true"></div>
+      <div id="spots" class="spots" aria-live="polite"></div>
+      <header class="viewer-head">
+        <button id="exit-tour" class="current-location-button" type="button" aria-label="Kembali ke menu"><span aria-hidden="true">←</span><span>Peta</span></button>
+        <div class="viewer-brand"><img src="./figma-assets/virtualtour360-brand.png" alt="VirtualTour360 di UiTM Raub"></div>
+        <div class="viewer-actions"><button id="focus-search" class="search-open-button" type="button" aria-controls="sidebar" aria-expanded="false">Lokasi</button></div>
+      </header>
+      <div class="drag-hint"><span aria-hidden="true">↔</span> <span id="drag-hint-copy">Seret untuk lihat</span></div>
+      <aside class="hunt" aria-label="Scavenger Hunt">
+        <button id="hunt-toggle" type="button" aria-controls="hunt-panel" aria-expanded="true">
+          <span id="hunt-title"></span><span aria-hidden="true" class="hunt-chevron">⌄</span>
+        </button>
+        <div id="hunt-panel">
+          <progress id="hunt-progress" aria-label="Misi selesai"></progress>
+          <strong id="hunt-name"></strong>
+          <p id="hunt-clue"></p>
+          <p id="hunt-hint" aria-live="polite"></p>
+          <p id="hunt-feedback" role="status"></p>
+          <div class="hunt-options">
+            <button id="hunt-help" type="button">Petunjuk</button>
+            <button id="hunt-book" type="button">Misi &amp; lencana</button>
+          </div>
+          <button id="hunt-check" type="button">Semak lokasi ini</button>
+        </div>
+      </aside>
+      <button id="open-place-info" class="viewer-info-button" type="button" aria-label="Lihat maklumat lokasi">i</button>
+      <div class="viewer-bottom">
+        <div class="viewer-place">
+          <img id="viewer-thumb" src="./dataran-360.jpg" alt="">
+          <div class="viewer-place-copy"><strong id="viewer-card-title">Dataran &amp; Parkir Utama</strong><small id="viewer-card-subtitle">UiTM Raub</small></div>
+          <button id="toggle-save" class="icon-button save-button" type="button" aria-label="Simpan lokasi">♡</button>
+        </div>
+      </div>
+      <div id="loading-note" class="loading-note" hidden>Memuat panorama...</div>
+    </section>
+  </main>
+
+  <div id="saved-backdrop" class="modal-backdrop" hidden>
+    <section class="info-modal saved-modal" role="dialog" aria-modal="true" aria-labelledby="saved-title">
+      <div class="saved-modal-head"><div><h2 id="saved-title">Lokasi Disimpan</h2></div><button id="close-saved" class="icon-button" type="button" aria-label="Tutup lokasi disimpan">×</button></div>
+      <div id="saved-list" class="saved-list" aria-live="polite"></div>
+    </section>
+  </div>
+
+  <div id="info-backdrop" class="modal-backdrop" hidden>
+    <section class="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-title">
+      <div id="modal-photo" class="modal-photo"><span class="availability">360° TERSEDIA</span><button id="close-info-x" class="icon-button modal-close" type="button" aria-label="Kembali ke panorama">←</button><button id="info-save" class="icon-button info-save" type="button" aria-label="Simpan lokasi">♡</button></div>
+      <div class="modal-content">
+        <span class="eyebrow">INFO TEMPAT</span>
+        <h2 id="info-title">Nama lokasi</h2>
+        <p id="info-description" class="modal-description"></p>
+        <div class="hours-box"><span class="hours-symbol" aria-hidden="true">◷</span><div><small>Waktu operasi</small><strong id="info-hours"></strong></div></div>
+        <div class="facility-block"><h3>Kemudahan tersedia</h3><div id="facility-list" class="facility-list"></div></div>
+      </div>
+      <div class="modal-footer"><button id="close-info" class="primary-button" type="button">Kembali ke Panorama</button><button id="modal-map" class="secondary-cta" type="button">Lihat Semua Lokasi</button></div>
+    </section>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./web-tour-export/marzipano.js"></script>
+  <script src="./panorama-tour-engine.js?v=campus-2"></script>
+  <dialog id="hunt-dialog" aria-labelledby="hunt-heading">
+    <form method="dialog"><button class="hunt-link" aria-label="Tutup" autofocus>×</button></form>
+    <span class="eyebrow">FRESHIE CAMPUS CHALLENGE</span>
+    <h2 id="hunt-heading"></h2>
+    <p id="hunt-summary"></p>
+    <div id="hunt-stages"></div>
+    <div id="hunt-badges"></div>
+    <button type="button" id="hunt-resume" class="primary-button"></button>
+    <button type="button" id="hunt-free" class="hunt-link">Jelajah bebas</button>
+  </dialog>
+  <script src="./hunt.js?v=1"></script>
+  <script src="./app.js?v=campus-3"></script>
+</body>
+</html>
